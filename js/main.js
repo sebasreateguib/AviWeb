@@ -32,7 +32,8 @@
         '" loading="lazy" width="880" height="640">' + tagHTML(p) + '</div>'
       : '<div class="card-media is-empty"><span>' + p.nombre + '</span>' + tagHTML(p) + '</div>';
 
-    return '<article class="card" data-cat="' + p.cat + '">' + media +
+    var cls = p.destacado ? 'card is-featured' : 'card';
+    return '<article class="' + cls + '" data-cat="' + p.cat + '">' + media +
       '<div class="card-body">' +
         '<h3>' + p.nombre + '</h3>' +
         '<p>' + p.desc + '</p>' +

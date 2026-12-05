@@ -220,7 +220,7 @@ strong { font-weight: 700; color: var(--color-ink); }
 .filter.is-active { background: var(--color-ink); color: var(--color-paper); }
 .filter:disabled { opacity: 0.55; cursor: not-allowed; }
 
-.grid-products { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.grid-products { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-flow: row dense; gap: var(--gap-columns); }
 .card {
   display: flex; flex-direction: column; padding: var(--space-xs);
   background: var(--color-card); border-radius: var(--radius-card);
@@ -228,7 +228,11 @@ strong { font-weight: 700; color: var(--color-ink); }
 }
 .card:hover { rotate: -1.5deg; translate: 0 -6px; box-shadow: var(--shadow-card); }
 .card-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius-sm); background: var(--color-paper-3); color: var(--color-ink); }
-.card-media img { width: 100%; height: 100%; object-fit: cover; scale: 1.09; }
+/* tight crop: zoom past the vegetable frame so only the cutting board and the cut show; the photo files stay untouched */
+.card-media img { width: 100%; height: 100%; object-fit: cover; scale: 1.25; transition: scale var(--dur-long) var(--ease-out); }
+.card:hover .card-media img { scale: 1.32; }
+.card[data-cat="vivo"] .card-media img { scale: 1; }
+.card[data-cat="vivo"]:hover .card-media img { scale: 1.06; }
 .card-media.is-empty { display: grid; place-items: center; padding: var(--space-lg); text-align: center; }
 .card-media.is-empty span { font-family: var(--font-display); font-size: var(--text-title); color: var(--color-ink); }
 .card-tag {
@@ -254,6 +258,20 @@ strong { font-weight: 700; color: var(--color-ink); }
 .card-add:active { transform: translateY(1px); }
 .card-add:disabled { opacity: 0.55; cursor: not-allowed; }
 .card-add.is-added { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+
+/* "Más pedido" cuts take two columns: a wide photo over a one-line body */
+.card.is-featured { grid-column: span 2; }
+.card.is-featured:hover { rotate: -0.6deg; }
+.card.is-featured .card-media { aspect-ratio: 16 / 10; }
+.card.is-featured .card-media img { scale: 1.08; }
+.card.is-featured:hover .card-media img { scale: 1.14; }
+.card.is-featured .card-body {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end;
+  column-gap: var(--space-lg); row-gap: var(--space-2xs);
+}
+.card.is-featured .card-body h3 { grid-column: 1; font-size: clamp(1.875rem, 1.2vw + 1.2rem, 2.5rem); }
+.card.is-featured .card-body p { grid-column: 1; max-width: 46ch; }
+.card.is-featured .card-add { grid-column: 2; grid-row: 1 / span 2; width: auto; padding-inline: var(--space-lg); }
 
 .catalog-foot { margin-top: var(--space-2xl); max-width: 70ch; color: var(--color-ink-2); }
 
@@ -515,6 +533,13 @@ body.has-quote-bar .wa-float { bottom: 6rem; }
   .card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: var(--space-sm); }
   .card:hover { rotate: 0deg; translate: 0 0; }
   .card-media { aspect-ratio: auto; min-height: 100%; }
+  .card-media img, .card:hover .card-media img { scale: 1.12; }
+  .card.is-featured { grid-column: auto; }
+  .card.is-featured:hover { rotate: 0deg; }
+  .card.is-featured .card-media { aspect-ratio: auto; }
+  .card.is-featured .card-body { display: flex; flex-direction: column; }
+  .card.is-featured .card-body h3 { font-size: 1.375rem; }
+  .card.is-featured .card-add { width: 100%; padding-inline: var(--space-sm); }
   .card-body { padding: var(--space-2xs) var(--space-2xs) var(--space-2xs) 0; }
   .card-body h3 { font-size: 1.375rem; }
   .card-body p { font-size: var(--text-sm); }
