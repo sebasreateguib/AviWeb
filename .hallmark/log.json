@@ -1,0 +1,34 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Narrative Workflow (kept order)",
+  "theme": "brand",
+  "axes": "light/display-condensed/warm",
+  "hero": "Stage",
+  "nav": "slab",
+  "footer": "index columns",
+  "imagery": "the client's product photos, natural",
+  "photos": [],
+  "entry": "none",
+  "sections": [
+   "hero",
+   "figures",
+   "pinned rows",
+   "grid",
+   "grid on field",
+   "logo wall",
+   "route board",
+   "steps",
+   "faq rows",
+   "form on field"
+  ],
+  "signature": "inspection stamp over the cut photos; cut list as market board",
+  "waived": [
+   "49b"
+  ],
+  "prompt": "wholesale chicken distributor in Lima, quote by WhatsApp",
+  "date": "2026-12-05"
+ }
+]

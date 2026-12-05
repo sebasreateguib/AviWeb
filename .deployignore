@@ -1,0 +1,5 @@
+# Estas carpetas NO hacen falta en el hosting: son insumos y utilidades.
+# El sitio publicado sólo necesita index.html, css/, js/ e img/ (logo.png,
+# productos/ y clientes/).
+tools/
+img/logo-clientes/

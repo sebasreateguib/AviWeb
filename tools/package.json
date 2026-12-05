@@ -1,0 +1,9 @@
+{
+  "name": "sasc-tools",
+  "private": true,
+  "description": "Utilidades de build para el sitio de Servicios Avicolas Santa Clara",
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  }
+}
