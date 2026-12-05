@@ -8,18 +8,20 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  /* brand: the logo's olive, red, lime and yellow, read from the old stylesheet */
-  --color-paper: oklch(96.8% 0.012 112); --color-paper-2: oklch(93.2% 0.022 112); --color-paper-3: oklch(89% 0.03 115);
-  --color-ink: oklch(23% 0.018 118); --color-ink-2: oklch(33% 0.018 118); --color-muted: oklch(45% 0.022 118);
-  --color-rule: oklch(82% 0.025 115);
-  --color-accent: oklch(47.5% 0.17 29.1); --color-accent-2: oklch(40.1% 0.145 29.7); --color-accent-ink: oklch(97.5% 0.01 90); --color-focus: oklch(50% 0.19 29);
-  --color-field: oklch(46.9% 0.062 121.3); --color-field-2: oklch(37.4% 0.051 122.1); --color-field-ink: oklch(96.5% 0.022 118);
-  --color-lime: oklch(86.8% 0.109 123.7); --color-seal: oklch(87.7% 0.18 93.1); --color-focus-dark: oklch(87.7% 0.18 93.1); --color-focus-paper: oklch(50% 0.19 29);
+  /* brand: the logo's red as a whole surface, its yellow as stickers, on market-paper cream; a food-brand poster, after Don Molinico (Awwwards SOTD) */
+  --color-paper: oklch(96.4% 0.026 86); --color-paper-2: oklch(92.6% 0.042 84); --color-paper-3: oklch(88.5% 0.055 82); --color-card: oklch(98.8% 0.01 86);
+  --color-ink: oklch(23% 0.035 35); --color-ink-2: oklch(33% 0.035 35); --color-muted: oklch(45% 0.035 40);
+  --color-rule: oklch(84% 0.04 75); --color-rule-strong: oklch(23% 0.035 35);
+  --color-accent: oklch(50.5% 0.195 28); --color-accent-2: oklch(43% 0.17 28); --color-accent-ink: oklch(97.5% 0.022 86);
+  --color-red: oklch(50.5% 0.195 28); --color-red-ink: oklch(97% 0.024 86); --color-red-ink-2: oklch(92% 0.04 70); --color-red-rule: oklch(97% 0.024 86 / 0.32);
+  --color-seal: oklch(87.5% 0.175 92); --color-seal-ink: oklch(23% 0.035 35);
+  --color-night: oklch(23% 0.035 35); --color-night-ink: oklch(96.4% 0.026 86); --color-night-ink-2: oklch(84% 0.03 80); --color-night-rule: oklch(96.4% 0.026 86 / 0.22);
+  --color-focus: oklch(43% 0.17 28); --color-focus-dark: oklch(87.5% 0.175 92); --color-focus-paper: oklch(43% 0.17 28);
   --color-wa: oklch(76.1% 0.201 149.7); --color-wa-ink: oklch(28.5% 0.064 154.1);
-  --color-veil: oklch(23% 0.018 118 / 0.06); --color-veil-2: oklch(96.5% 0.022 118 / 0.14); --color-veil-3: oklch(96.5% 0.022 118 / 0.28);
-  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif; --font-body: "Archivo", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
-  --display-stretch: 72%; --display-weight: 800;
-  --radius-card: 3px; --radius-pill: 999px; --rule-hair: 1px; --rule-heavy: 3px; --shadow-card: none;
+  --shadow-card: 0 18px 40px -18px oklch(23% 0.035 35 / 0.45);
+  --font-display: "Anton", "Impact", ui-sans-serif, sans-serif; --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  --display-weight: 400;
+  --radius-card: 18px; --radius-sm: 12px; --radius-pill: 999px; --rule-hair: 1px; --rule-heavy: 2px;
   --header-h: 76px;
-  --tracking-display: -0.01em;
+  --tracking-display: 0.005em;
 }
